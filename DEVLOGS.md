@@ -7,3 +7,5 @@ This error came up after the renaming buttons for the Windows Form GUI: ```Depos
 I had to manually add '''private Button DepositBtn;''' to ```Form1.Designer.cs```. I'm not sure why it didn't populate upon adding the Deposit Button to the Windows Form GUI. All the other components were populated to Form 1 upon adding them to the WindowsForm.<br>
 # Auto Size Columns
 * Right click the Grid ```BankAccountsGrid```, and select ```Fill``` from the ```AutoSizeColumnsMode``` dropdown menu.
+# Find and Replace - ALL FILES
+```ctrl``` + ```shift``` + ```H```
